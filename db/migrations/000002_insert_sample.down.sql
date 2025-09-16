@@ -1,0 +1,1 @@
+DELETE FROM users WHERE email IN ('admin@example.com', 'john@example.com', 'jane@example.com');

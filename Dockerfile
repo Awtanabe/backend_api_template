@@ -1,5 +1,5 @@
 # Base stage
-FROM golang:1.21-alpine AS base
+FROM golang:1.25-alpine AS base
 
 WORKDIR /app
 
@@ -9,7 +9,7 @@ RUN go mod download
 # Development stage
 FROM base AS development
 
-RUN go install github.com/cosmtrek/air@latest
+RUN go install github.com/air-verse/air@latest
 
 COPY . .
 RUN mkdir -p tmp
