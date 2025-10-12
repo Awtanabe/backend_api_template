@@ -4,6 +4,7 @@ import (
 	"log"
 	"net/http"
 	"shoppinglist-backend/db"
+	"shoppinglist-backend/sdk"
 
 	_ "github.com/go-sql-driver/mysql"
 	"github.com/labstack/echo/v4"
@@ -12,6 +13,8 @@ import (
 func main() {
 	db.InitDB()
 	log.Println("Successfully connected to database")
+
+	sdk.SetUpLogger()
 
 	e := echo.New()
 
